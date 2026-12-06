@@ -4,9 +4,17 @@
 
 A parental screen-time and quiz control app for Android TVs and set-top boxes running Android 4.4 (API 19) and above. Parents choose which TV apps to track, set the watch time per round, and configure the quiz scope. When time is up, the app tries to pause playback and shows a full-screen multiple-choice quiz. Completing the quiz or entering the parental PIN starts the next viewing round.
 
+## Screenshots
+
+| Home Dashboard | Parental Settings |
+| :---: | :---: |
+| ![Home Dashboard](assets/screenshots/home.png) | ![Parental Settings](assets/screenshots/settings.png) |
+| **Parental PIN** | **Full-Screen Quiz** |
+| ![Parental PIN](assets/screenshots/pin.png) | ![Full-Screen Quiz](assets/screenshots/quiz.png) |
+
 ## Installation and Setup
 
-The current application ID is `com.cadenliu.android.tv.timecontrol`. When replacing an older package name, Android installs this build as a separate app, so please re-enable accessibility and reconfigure the parental PIN and watched apps.
+The current application ID is `com.cadenliu.android.tv.timecontrol`.
 
 1. Install the APK on your TV, then open **Watch Break** from the TV app list.
 2. Select **Enable accessibility** and turn on **Watch Break** in system settings. If the shortcut fails, the app displays setup guidance; you can also open **Can’t find accessibility?** from the home screen. Newer TVs may require enabling **Allow restricted settings** in the app info page first. Android 4.4 and 5.0 use a system overlay window for the full-screen quiz; if your device provides a "Display over other apps" toggle, allow **Watch Break**.
@@ -36,7 +44,7 @@ Open the app first and enable the **Watch Break** accessibility service. After t
 - Watch time accumulates only while a selected app is in the foreground. Returning to the launcher, switching to another app, or turning the screen off pauses the timer. Time continues to count while browsing or pausing inside a selected app as long as it remains in the foreground.
 - **By grade** mode requires 1 correct answer per round by default. **Add & subtract to 20** requires 10 correct answers per round, with operands and answers within integers `0`–`20`. In both modes, each wrong answer adds 1 to the remaining count, and each correct answer draws a new question if more remain. The active question and remaining count are saved locally and survive reboots.
 - Parents can select any elementary grade from Grade 1 to Grade 6 and enable any combination of **Math**, **English**, and **Language arts**. Each regional bank contains 200 multiple-choice questions per grade and subject (54,000 questions across 15 regional banks). English lessons keep English practice content with localized instructions; Math exercises use local vocabulary, currencies, and decimal formatting. Curriculum pacing varies by school.
-- Question banks are chosen by the app's active language and region (or the TV's system locale if no per-app language is set). Supported regions are Mainland China, Taiwan, Hong Kong, the United States, the United Kingdom, Japan, South Korea, Thailand, Indonesia, India, Malaysia, Brazil, Portugal, Spain, and Mexico. Macau shares the Hong Kong bank; other Spanish locales use the Mexico bank; other English and Portuguese locales fall back to the US and Brazil banks respectively; Traditional Chinese without a matching region uses the Taiwan bank.
+- Question banks are chosen by the app's active language and region (or the TV's system locale if no per-app language is set). Supported regions are Mainland China, Taiwan (China), Hong Kong (China), the United States, the United Kingdom, Japan, South Korea, Thailand, Indonesia, India, Malaysia, Brazil, Portugal, Spain, and Mexico. Macau (China) shares the Hong Kong (China) bank; other Spanish locales use the Mexico bank; other English and Portuguese locales fall back to the US and Brazil banks respectively; Traditional Chinese without a matching region uses the Taiwan (China) bank.
 - When switching language or region, subsequent new questions are drawn from the updated regional bank while keeping the current on-screen question, options, and remaining count intact. Question banks and settings are stored locally on the TV.
 - When upgrading from older versions, previous multi-grade ranges map to the lower grade in the range (for example, Grades 3–4 maps to Grade 3), and any in-progress question remains answerable.
 - When time is up, the app first tries to click a visible pause button inside the selected app's UI. If none is found, it dispatches a media pause key event and requests media audio focus while the quiz is open to help compatible players pause audio and video. Some third-party players may continue playing; playback can be resumed after unlocking.
