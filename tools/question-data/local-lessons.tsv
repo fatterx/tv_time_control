@@ -1,0 +1,47 @@
+# Region or language column|grade|prompt|correct|wrong|wrong|wrong
+en-US|1|Which spelling is used in American English?|color|culler|coler|culor
+en-US|2|In American English, what is a truck used for?|Carrying goods|Measuring temperature|Playing music|Writing a letter
+en-US|3|In American English, which word usually means an underground train system?|subway|sidewalk|driveway|highway
+en-GB|1|Which spelling is used in British English?|colour|culour|collour|coloar
+en-GB|2|Which word would you use for a heavy vehicle that carries goods in British English?|lorry|pavement|trolley|ticket
+en-GB|3|In British English, where does a pedestrian usually walk beside a road?|On the pavement|On the bonnet|In the boot|On the windscreen
+zh-TW|1|「一（　）鳥」要填哪個量詞？|隻|支|張|本
+zh-TW|2|「借書後要記得歸還。」是在提醒什麼？|把借來的書還回去|替借來的書換封面|買一本新的書|在書上寫名字
+zh-TW|3|公車站牌上寫「末班車」。意思是什麼？|當天最後一班車|當天第一班車|不用付錢的車|只載學生的車
+zh-HK|1|「一（　）巴士」要填哪個量詞？|輛|盞|張|本
+zh-HK|2|同學說「我乘港鐵返學」。他用哪種交通工具？|港鐵|渡輪|的士|單車
+zh-HK|3|「候車處」這個指示牌告訴乘客什麼？|在這裡等車|在這裡還書|在這裡買菜|在這裡過馬路
+zh-HK|4|圖書館貼出「本館逢星期一休館」。星期一可以在館內借書嗎？|不可以，當天休館|可以，只限上午|可以，只限下午|可以，因為是平日
+ja|2|「がっこう」の「っ」はどのくらいの長さですか。|一拍|二拍|三拍|四拍
+ja|3|「わたしは図書館で本を借りました。」何を借りましたか。|本|図書館|かばん|えんぴつ
+ja|4|「雨だったので、遠足は延期になった。」延期の理由は何ですか。|雨が降った|道を間違えた|時間を忘れた|バスに乗り遅れた
+ko|1|‘가방’에서 첫 글자는 무엇인가요?|가|방|나|바
+ko|2|어느 표현의 띄어쓰기가 맞나요?|책을 읽어요|책 을읽어요|책 을 읽어요|책을읽어요
+ko|3|‘버스가 늦게 와서 지각했어요.’ 왜 지각했나요?|버스가 늦게 와서|책을 놓고 와서|길이 막히지 않아서|교실이 닫혀서
+th|1|คำว่า “ปลา” ขึ้นต้นด้วยตัวอักษรใด|ป|ล|า|พ
+th|2|คำใดสะกดถูกต้องและหมายถึงห้องที่ใช้เรียนหนังสือ|ห้องเรียน|ห้องเลียน|ห้องเรัยน|หองเรียน
+th|3|ป้ายเขียนว่า “กรุณาถอดรองเท้าก่อนเข้า” ควรทำอย่างไร|ถอดรองเท้าก่อนเข้า|เคาะประตูก่อน|เปิดหน้าต่าง|เดินไปทางซ้าย
+id|1|Huruf apa yang mengawali kata “buku”?|b|u|k|d
+id|2|Penulisan mana yang baku untuk menunjukkan tempat?|di sekolah|disekolah|diSekolah|di-sekolah
+id|3|Manakah kata yang memakai awalan “di-”?|dibaca|di rumah|di pasar|di kelas
+id|4|Rina meminjam buku milik Sari. Buku itu milik siapa?|Sari|Rina|Ayu|Dewi
+hi|1|“किताब” शब्द का पहला अक्षर कौन-सा है?|क|ब|त|ट
+hi|2|“फूल” में कौन-सी मात्रा लगी है?|ऊ की मात्रा|इ की मात्रा|आ की मात्रा|ए की मात्रा
+hi|3|“बगीचे में बच्चे खेल रहे हैं।” कौन खेल रहे हैं?|बच्चे|माली|पक्षी|शिक्षक
+hi|4|“पुस्तकालय में धीरे बोलें” का उद्देश्य क्या है?|शांति बनाए रखना|किताबें खरीदना|खेल शुरू करना|दरवाज़ा बंद करना
+ms|1|Apakah huruf pertama bagi perkataan “buku”?|b|u|k|d
+ms|2|Penulisan manakah yang betul untuk menunjukkan tempat?|di sekolah|disekolah|diSekolah|di-sekolah
+ms|3|Perkataan manakah yang mempunyai imbuhan awalan “ber-”?|bermain|mainan|permainan|dimainkan
+ms|4|Papan tanda berbunyi “Senyap, peperiksaan sedang berlangsung”. Apakah tujuannya?|Supaya calon boleh menumpukan perhatian|Supaya calon keluar segera|Supaya calon membawa buku|Supaya orang membuka tingkap
+pt-BR|1|Qual é a primeira letra da palavra “bola”?|b|o|l|a
+pt-BR|2|Em qual opção a palavra “lápis” está escrita corretamente?|lápis|lapís|lápiz|lápiss
+pt-BR|3|Qual palavra indica o veículo que passa no ponto para levar passageiros?|ônibus|geladeira|calçada|caderno
+pt-PT|1|Qual é a primeira letra da palavra «bola»?|b|o|l|a
+pt-PT|2|Qual das palavras se escreve corretamente?|maçã|maçá|massã|masã
+pt-PT|3|Em Portugal, que veículo urbano costuma parar para levar passageiros numa paragem?|autocarro|carrinho de mão|bicicleta|camião de carga
+es-ES|1|¿Con qué letra empieza «luna»?|l|u|n|a
+es-ES|2|¿En qué opción está bien escrita la palabra?|lápiz|lapíz|lápiss|lápizz
+es-ES|3|En España, ¿qué es un «ordenador»?|Un equipo informático|Un mueble para lápices|Un tipo de autobús|Un juguete de cuerda
+es-MX|1|¿Con qué letra empieza «luna»?|l|u|n|a
+es-MX|2|¿En qué opción está bien escrita la palabra?|lápiz|lapíz|lápiss|lápizz
+es-MX|3|En México, ¿qué palabra se usa para el aparato con el que escribimos un archivo digital?|computadora|libreta|engrapadora|estufa

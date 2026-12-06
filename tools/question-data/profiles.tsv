@@ -1,0 +1,15 @@
+# Region|language column|currency|price multiplier|grade 2 grouping|grade 6 focus|names
+en-US|en|cents|1|no|ratio|Avery,Jordan,Riley,Casey,Morgan,Taylor
+en-GB|en|pence|1|2,5,10|ratio|Amelia,Noah,Isla,Oliver,Mia,George
+zh-TW|zh-Hant|新臺幣元|1|full|ratio|佳穎,宇翔,品妤,子晴,柏翰,怡君
+zh-HK|zh-Hant|港元|1|full|fractions|嘉欣,梓軒,家怡,樂怡,俊朗,芷晴
+ja-JP|ja|円|10|full|ratio|はる,ゆい,そうた,あおい,りく,さくら
+ko-KR|ko|원|100|full|ratio|지우,서준,하윤,민준,지민,서연
+th-TH|th|บาท|1|no|fractions|มะลิ,ต้น,พิม,แก้ว,บัว,นที
+id-ID|id|rupiah|1000|no|ratio|Ayu,Budi,Dewi,Rina,Bayu,Sari
+hi-IN|hi|रुपये|1|no|fractions|आरव,अनया,मीरा,कबीर,तारा,रिया
+ms-MY|ms|ringgit|1|full|fractions|Aina,Amir,Siti,Hafiz,Farah,Mei
+pt-BR|pt|reais|1|no|fractions|Ana,João,Lia,Miguel,Bia,Pedro
+pt-PT|pt|cêntimos|1|2,5,10|ratio|Inês,Diogo,Leonor,Tiago,Beatriz,Rui
+es-ES|es|céntimos|1|2,5,10|ratio|Lucía,Hugo,Ana,Pablo,Inés,Leo
+es-MX|es|pesos|1|no|fractions|Lupita,Diego,Sofía,Mateo,Valeria,Emilio

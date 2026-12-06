@@ -1,0 +1,25 @@
+# id|en|zh-Hant|ja|ko|th|id|hi|ms|pt|es
+size|big~small|大~小|大きい~小さい|크다~작다|ใหญ่~เล็ก|besar~kecil|बड़ा~छोटा|besar~kecil|grande~pequeno|grande~pequeño
+height|high~low|高~低|高い~低い|높다~낮다|สูง~ต่ำ|tinggi~rendah|ऊँचा~नीचा|tinggi~rendah|alto~baixo|alto~bajo
+speed|fast~slow|快~慢|速い~遅い|빠르다~느리다|เร็ว~ช้า|cepat~lambat|तेज़~धीमा|laju~perlahan|rápido~lento|rápido~lento
+temperature|hot~cold|熱~冷|暑い~寒い|뜨겁다~차갑다|ร้อน~เย็น|panas~dingin|गरम~ठंडा|panas~sejuk|quente~frio|caliente~frío
+distance|near~far|近~遠|近い~遠い|가깝다~멀다|ใกล้~ไกล|dekat~jauh|पास~दूर|dekat~jauh|perto~longe|cerca~lejos
+fullness|full~empty|滿~空|いっぱい~からっぽ|가득하다~비어 있다|เต็ม~ว่าง|penuh~kosong|भरा~खाली|penuh~kosong|cheio~vazio|lleno~vacío
+weight|heavy~light|重~輕|重い~軽い|무겁다~가볍다|หนัก~เบา|berat~ringan|भारी~हल्का|berat~ringan|pesado~leve|pesado~ligero
+light|bright~dark|明亮~黑暗|明るい~暗い|밝다~어둡다|สว่าง~มืด|terang~gelap|उजला~अँधेरा|cerah~gelap|claro~escuro|claro~oscuro
+direction|left~right|左~右|左~右|왼쪽~오른쪽|ซ้าย~ขวา|kiri~kanan|बायाँ~दायाँ|kiri~kanan|esquerda~direita|izquierda~derecha
+clean|clean~dirty|乾淨~骯髒|きれい~汚い|깨끗하다~더럽다|สะอาด~สกปรก|bersih~kotor|साफ़~गंदा|bersih~kotor|limpo~sujo|limpio~sucio
+position|inside~outside|裡面~外面|内側~外側|안쪽~바깥쪽|ข้างใน~ข้างนอก|di dalam~di luar|अंदर~बाहर|di dalam~di luar|dentro~fora|dentro~fuera
+start|begin~end|開始~結束|始める~終える|시작하다~끝내다|เริ่ม~จบ|memulai~mengakhiri|शुरू करना~समाप्त करना|bermula~berakhir|começar~terminar|empezar~terminar
+new|new~old|新~舊|新しい~古い|새것~헌것|ใหม่~เก่า|baru~lama|नया~पुराना|baharu~lama|novo~velho|nuevo~viejo
+sound|loud~quiet|吵鬧~安靜|うるさい~静か|시끄럽다~조용하다|เสียงดัง~เงียบ|bising~hening|शोरगुल~शांति|bising~senyap|barulhento~silencioso|ruidoso~silencioso
+moisture|wet~dry|濕~乾|ぬれている~かわいている|젖다~마르다|เปียก~แห้ง|basah~kering|गीला~सूखा|basah~kering|molhado~seco|mojado~seco
+open|open~closed|開著~關著|開いている~閉まっている|열려 있다~닫혀 있다|เปิด~ปิด|terbuka~tertutup|खुला~बंद|terbuka~tertutup|aberto~fechado|abierto~cerrado
+early|early~late|早~晚|早い~遅い|이르다~늦다|แต่เนิ่น ๆ~ล่าช้า|awal~terlambat|जल्दी~देर|awal~lewat|cedo~tarde|temprano~tarde
+remember|remember~forget|記得~忘記|覚えている~忘れる|기억하다~잊다|จำ~ลืม|mengingat~melupakan|याद रखना~भूलना|mengingati~melupakan|lembrar~esquecer|recordar~olvidar
+easy|easy~difficult|容易~困難|簡単~難しい|쉽다~어렵다|ง่าย~ยาก|mudah~sulit|आसान~कठिन|mudah~sukar|fácil~difícil|fácil~difícil
+increase|increase~decrease|增加~減少|増える~減る|증가하다~감소하다|เพิ่มขึ้น~ลดลง|bertambah~berkurang|बढ़ना~घटना|bertambah~berkurang|aumentar~diminuir|aumentar~disminuir
+truth|true~false|真實~虛假|本当~うそ|참~거짓|จริง~เท็จ|benar~palsu|सच~झूठ|benar~palsu|verdadeiro~falso|verdadero~falso
+public|public~private|公開~私下|公的~私的|공적~사적|สาธารณะ~ส่วนตัว|umum~pribadi|सार्वजनिक~निजी|awam~persendirian|público~privado|público~privado
+presence|present~absent|出席~缺席|出席~欠席|출석~결석|มา~ขาด|hadir~absen|उपस्थित~अनुपस्थित|hadir~tidak hadir|presente~ausente|presente~ausente
+flex|flexible~rigid|柔軟~僵硬|柔軟~硬直|유연하다~뻣뻣하다|ยืดหยุ่น~แข็งทื่อ|lentur~kaku|लचीला~कठोर|lentur~tegar|flexível~rígido|flexible~rígido

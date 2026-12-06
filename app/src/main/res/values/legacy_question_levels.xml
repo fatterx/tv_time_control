@@ -1,0 +1,15 @@
+<resources>
+    <!-- Exact values stored in grade_label by older versions. Keep in QuestionCodec.LEGACY_LEVELS order. -->
+    <string-array name="legacy_question_level_labels" translatable="false">
+        <item>一年级</item>
+        <item>二年级</item>
+        <item>三年级</item>
+        <item>四年级</item>
+        <item>五年级</item>
+        <item>六年级</item>
+        <item>一至二年级</item>
+        <item>三至四年级</item>
+        <item>五至六年级</item>
+        <item>20 以内加减法</item>
+    </string-array>
+</resources>

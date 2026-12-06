@@ -1,0 +1,3 @@
+<resources>
+    <item type="drawable" name="tv_banner">@drawable/tv_banner_hant</item>
+</resources>

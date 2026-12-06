@@ -1,0 +1,97 @@
+# category|en|zh-Hant|ja|ko|th|id|hi|ms|pt|es
+animals|cat|貓|ねこ|고양이|แมว|kucing|बिल्ली|kucing|gato|gato
+animals|dog|狗|いぬ|개|สุนัข|anjing|कुत्ता|anjing|cão|perro
+animals|duck|鴨子|あひる|오리|เป็ด|bebek|बतख|itik|pato|pato
+animals|rabbit|兔子|うさぎ|토끼|กระต่าย|kelinci|खरगोश|arnab|coelho|conejo
+animals|elephant|大象|ぞう|코끼리|ช้าง|gajah|हाथी|gajah|elefante|elefante
+animals|tiger|老虎|とら|호랑이|เสือ|harimau|बाघ|harimau|tigre|tigre
+animals|monkey|猴子|さる|원숭이|ลิง|monyet|बंदर|monyet|macaco|mono
+animals|frog|青蛙|かえる|개구리|กบ|katak|मेंढक|katak|sapo|rana
+animals|giraffe|長頸鹿|きりん|기린|ยีราฟ|jerapah|जिराफ़|zirafah|girafa|jirafa
+animals|goat|山羊|やぎ|염소|แพะ|kambing|बकरी|kambing|cabra|cabra
+animals|lion|獅子|ライオン|사자|สิงโต|singa|शेर|singa|leão|león
+animals|panda|熊貓|パンダ|판다|แพนด้า|panda|पांडा|panda|panda|panda
+fruit|apple|蘋果|りんご|사과|แอปเปิล|apel|सेब|epal|maçã|manzana
+fruit|banana|香蕉|バナナ|바나나|กล้วย|pisang|केला|pisang|banana|plátano
+fruit|orange|柳橙|オレンジ|오렌지|ส้ม|jeruk|संतरा|oren|laranja|naranja
+fruit|mango|芒果|マンゴー|망고|มะม่วง|mangga|आम|mangga|manga|mango
+fruit|grape|葡萄|ぶどう|포도|องุ่น|anggur|अंगूर|anggur|uva|uva
+fruit|pear|梨子|なし|배|ลูกแพร์|pir|नाशपाती|pir|pera|pera
+fruit|watermelon|西瓜|すいか|수박|แตงโม|semangka|तरबूज़|tembikai|melancia|sandía
+fruit|pineapple|鳳梨|パイナップル|파인애플|สับปะรด|nanas|अनानास|nanas|abacaxi|piña
+fruit|lemon|檸檬|レモン|레몬|เลมอน|lemon|नींबू|lemon|limão|limón
+fruit|peach|桃子|もも|복숭아|ลูกพีช|persik|आड़ू|pic|pêssego|melocotón
+fruit|guava|芭樂|グアバ|구아바|ฝรั่ง|jambu biji|अमरूद|jambu batu|goiaba|guayaba
+fruit|strawberry|草莓|いちご|딸기|สตรอว์เบอร์รี|stroberi|स्ट्रॉबेरी|strawberi|morango|fresa
+school|pencil|鉛筆|えんぴつ|연필|ดินสอ|pensil|पेंसिल|pensel|lápis|lápiz
+school|eraser|橡皮擦|けしゴム|지우개|ยางลบ|penghapus|रबड़|pemadam|borracha|goma de borrar
+school|ruler|尺|ものさし|자|ไม้บรรทัด|penggaris|पैमाना|pembaris|régua|regla
+school|notebook|筆記本|ノート|공책|สมุด|buku catatan|कॉपी|buku nota|caderno|cuaderno
+school|glue|膠水|のり|풀|กาว|lem|गोंद|gam|cola|pegamento
+school|scissors|剪刀|はさみ|가위|กรรไกร|gunting|कैंची|gunting|tesoura|tijeras
+school|crayon|蠟筆|クレヨン|크레용|สีเทียน|krayon|मोमी रंग|krayon|giz de cera|cera de colores
+school|backpack|書包|ランドセル|책가방|กระเป๋านักเรียน|tas sekolah|बस्ता|beg sekolah|mochila|mochila
+school|chalk|粉筆|チョーク|분필|ชอล์ก|kapur tulis|खड़िया|kapur tulis|giz|tiza
+school|marker|麥克筆|マーカー|마커|ปากกาเมจิก|spidol|मार्कर|pen penanda|marcador|rotulador
+school|sharpener|削筆器|えんぴつ削り|연필깎이|กบเหลาดินสอ|rautan|शार्पनर|pengasah|apontador|sacapuntas
+school|calculator|計算機|電卓|계산기|เครื่องคิดเลข|kalkulator|कैलकुलेटर|kalkulator|calculadora|calculadora
+travel|bus|公車|バス|버스|รถเมล์|bus|बस|bas|ônibus|autobús
+travel|train|火車|電車|기차|รถไฟ|kereta api|रेलगाड़ी|kereta api|trem|tren
+travel|boat|小船|ボート|보트|เรือ|perahu|नाव|bot|barco|barco
+travel|plane|飛機|飛行機|비행기|เครื่องบิน|pesawat|हवाई जहाज़|kapal terbang|avião|avión
+travel|bicycle|腳踏車|自転車|자전거|จักรยาน|sepeda|साइकिल|basikal|bicicleta|bicicleta
+travel|car|汽車|自動車|자동차|รถยนต์|mobil|कार|kereta|carro|coche
+travel|tram|電車|路面電車|노면 전차|รถราง|trem kota|ट्राम|trem|bonde|tranvía
+travel|taxi|計程車|タクシー|택시|แท็กซี่|taksi|टैक्सी|teksi|táxi|taxi
+travel|subway|捷運|地下鉄|지하철|รถไฟใต้ดิน|kereta bawah tanah|मेट्रो|kereta api bawah tanah|metrô|metro
+travel|truck|卡車|トラック|트럭|รถบรรทุก|truk|ट्रक|lori|caminhão|camión
+travel|helicopter|直升機|ヘリコプター|헬리콥터|เฮลิคอปเตอร์|helikopter|हेलिकॉप्टर|helikopter|helicóptero|helicóptero
+travel|ferry|渡輪|フェリー|여객선|เรือข้ามฟาก|feri|फ़ेरी|feri|balsa|transbordador
+clothes|hat|帽子|ぼうし|모자|หมวก|topi|टोपी|topi|chapéu|sombrero
+clothes|shirt|襯衫|シャツ|셔츠|เสื้อเชิ้ต|kemeja|कमीज़|kemeja|camisa|camisa
+clothes|skirt|裙子|スカート|치마|กระโปรง|rok|स्कर्ट|skirt|saia|falda
+clothes|sock|襪子|くつした|양말|ถุงเท้า|kaus kaki|मोज़ा|stoking|meia|calcetín
+clothes|shoe|鞋子|くつ|신발|รองเท้า|sepatu|जूता|kasut|sapato|zapato
+clothes|scarf|圍巾|マフラー|목도리|ผ้าพันคอ|syal|मफ़लर|selendang|cachecol|bufanda
+clothes|glove|手套|手ぶくろ|장갑|ถุงมือ|sarung tangan|दस्ताना|sarung tangan|luva|guante
+clothes|coat|大衣|コート|코트|เสื้อโค้ต|mantel|कोट|kot|casaco|abrigo
+clothes|belt|皮帶|ベルト|허리띠|เข็มขัด|ikat pinggang|बेल्ट|tali pinggang|cinto|cinturón
+clothes|sweater|毛衣|セーター|스웨터|เสื้อกันหนาว|sweter|स्वेटर|baju sejuk|suéter|jersey
+clothes|raincoat|雨衣|レインコート|우비|เสื้อกันฝน|jas hujan|बरसाती|baju hujan|capa de chuva|impermeable
+clothes|vest|背心|ベスト|조끼|เสื้อกั๊ก|rompi|बनियान|ves|colete|chaleco
+places|library|圖書館|図書館|도서관|ห้องสมุด|perpustakaan|पुस्तकालय|perpustakaan|biblioteca|biblioteca
+places|park|公園|公園|공원|สวนสาธารณะ|taman|उद्यान|taman|parque|parque
+places|market|市場|市場|시장|ตลาด|pasar|बाज़ार|pasar|mercado|mercado
+places|museum|博物館|博物館|박물관|พิพิธภัณฑ์|museum|संग्रहालय|muzium|museu|museo
+places|school|學校|学校|학교|โรงเรียน|sekolah|विद्यालय|sekolah|escola|escuela
+places|station|車站|駅|역|สถานี|stasiun|स्टेशन|stesen|estação|estación
+places|hospital|醫院|病院|병원|โรงพยาบาล|rumah sakit|अस्पताल|hospital|hospital|hospital
+places|beach|海灘|海岸|해변|ชายหาด|pantai|समुद्र तट|pantai|praia|playa
+places|bakery|麵包店|パン屋|빵집|ร้านขนมปัง|toko roti|बेकरी|kedai roti|padaria|panadería
+places|zoo|動物園|動物園|동물원|สวนสัตว์|kebun binatang|चिड़ियाघर|zoo|zoológico|zoológico
+places|aquarium|水族館|水族館|수족관|พิพิธภัณฑ์สัตว์น้ำ|akuarium umum|मछलीघर|akuarium awam|aquário|acuario
+places|stadium|體育場|競技場|경기장|สนามกีฬา|stadion|खेल का मैदान|stadium|estádio|estadio
+instruments|drum|鼓|たいこ|북|กลอง|drum|ढोल|dram|tambor|tambor
+instruments|flute|長笛|フルート|플루트|ขลุ่ย|seruling|बाँसुरी|seruling|flauta|flauta
+instruments|guitar|吉他|ギター|기타|กีตาร์|gitar|गिटार|gitar|violão|guitarra
+instruments|violin|小提琴|バイオリン|바이올린|ไวโอลิน|biola|वायलिन|biola|violino|violín
+instruments|piano|鋼琴|ピアノ|피아노|เปียโน|piano|पियानो|piano|piano|piano
+instruments|trumpet|小號|トランペット|트럼펫|ทรัมเป็ต|trompet|ट्रम्पेट|trompet|trompete|trompeta
+instruments|harp|豎琴|ハープ|하프|พิณ|harpa|हार्प|harpa|harpa|arpa
+instruments|cello|大提琴|チェロ|첼로|เชลโล|selo|चेलो|celo|violoncelo|violonchelo
+instruments|harmonica|口琴|ハーモニカ|하모니카|ฮาร์โมนิกา|harmonika|हारमोनिका|harmonika|gaita|armónica
+instruments|tambourine|鈴鼓|タンバリン|탬버린|แทมบูรีน|tamborin|खँजरी|tamborin|pandeiro|pandereta
+instruments|clarinet|單簧管|クラリネット|클라리넷|คลาริเน็ต|klarinet|क्लैरिनेट|klarinet|clarinete|clarinete
+instruments|saxophone|薩克斯風|サクソフォン|색소폰|แซกโซโฟน|saksofon|सैक्सोफ़ोन|saksofon|saxofone|saxofón
+nature|river|河流|川|강|แม่น้ำ|sungai|नदी|sungai|rio|río
+nature|mountain|高山|山|산|ภูเขา|gunung|पहाड़|gunung|montanha|montaña
+nature|forest|森林|森林|숲|ป่า|hutan|जंगल|hutan|floresta|bosque
+nature|lake|湖泊|湖|호수|ทะเลสาบ|danau|झील|tasik|lago|lago
+nature|island|島嶼|島|섬|เกาะ|pulau|द्वीप|pulau|ilha|isla
+nature|desert|沙漠|砂漠|사막|ทะเลทราย|gurun|रेगिस्तान|gurun|deserto|desierto
+nature|valley|山谷|谷|골짜기|หุบเขา|lembah|घाटी|lembah|vale|valle
+nature|volcano|火山|火山|화산|ภูเขาไฟ|gunung berapi|ज्वालामुखी|gunung berapi|vulcão|volcán
+nature|cave|洞穴|洞窟|동굴|ถ้ำ|gua|गुफा|gua|caverna|cueva
+nature|waterfall|瀑布|滝|폭포|น้ำตก|air terjun|झरना|air terjun|cachoeira|cascada
+nature|glacier|冰河|氷河|빙하|ธารน้ำแข็ง|gletser|हिमनद|glasier|geleira|glaciar
+nature|ocean|海洋|海洋|대양|มหาสมุทร|samudra|महासागर|lautan|oceano|océano
