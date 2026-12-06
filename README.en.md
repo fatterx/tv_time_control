@@ -70,3 +70,7 @@ Use `gradlew.bat` on Windows. The debug APK is written to `app/build/outputs/apk
 Regional question banks live in `app/src/main/assets/questions/` and are named by language and region tag (for example, `zh-TW.tsv` and `es-MX.tsv`). The Mainland China bank (`zh-CN.tsv`) preserves the original questions. Templates, vocabularies, and regional overrides for the other banks live in `tools/question-data/`. After editing them, run `python3 tools/generate-questions.py` to regenerate the TSVs, and run with `--check` to verify output integrity, counts, prompts, and options.
 
 Grade progression draws on public curriculum references such as England's primary mathematics programme of study, Japan's elementary arithmetic curriculum guide, and Brazil's BNCC; all exercises were written specifically for this project. [England Mathematics Curriculum](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) · [Japan MEXT Elementary Math Guide](https://www.mext.go.jp/content/20211102-mxt_kyoiku02-100002607_04.pdf) · [Brazil BNCC](https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf)
+
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).

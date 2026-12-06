@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 caden
+# SPDX-License-Identifier: Apache-2.0
 """Build reproducible regional practice banks and validate the distributed TSVs."""
 
 import argparse

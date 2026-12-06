@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright 2026 caden
+# SPDX-License-Identifier: Apache-2.0
+
 set -euo pipefail
 
 if [[ $# -ne 1 || -z "$1" || "$1" == -* ]]; then

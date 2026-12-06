@@ -70,3 +70,7 @@ Windows 下使用 `gradlew.bat`。安装包位于 `app/build/outputs/apk/debug/a
 地区题库位于 `app/src/main/assets/questions/`，文件名使用语言和地区代码，例如 `zh-TW.tsv`、`es-MX.tsv`。中国大陆题库沿用原有题目。其他题库的分年级模板、词表和地区差异位于 `tools/question-data/`。修改后运行 `python3 tools/generate-questions.py` 更新 TSV，再加 `--check` 校验生成结果、题量、题干和选项。
 
 年级难度参考了各地教学资料中的进度，例如英国小学的分数与比例、日本低年级的简单分数，以及巴西六年级的分数运算。题目为项目编写的练习。[英格兰数学课程](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) · [日本小学算数解说](https://www.mext.go.jp/content/20211102-mxt_kyoiku02-100002607_04.pdf) · [巴西 BNCC](https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf)
+
+## 开源协议
+
+本项目基于 [Apache License 2.0](LICENSE) 开源。
